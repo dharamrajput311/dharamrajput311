@@ -2,7 +2,7 @@
 
 I'm a software engineer with 8+ years of experience in SQL Server, SSIS, ETL development and database solutions.
 
-My professional experience includes developing and maintaining data integration pipelines, database performance tuning, production support and troubleshooting data-related issues.
+My professional experience includes designing and developing database objects, building and maintaining SSIS pipelines, query optimization, performance tuning and production support.
 
 I'm currently expanding my expertise into modern Data Engineering, with a focus on Python, PySpark, Databricks and scalable data processing.
 
@@ -31,7 +31,7 @@ I'm currently expanding my expertise into modern Data Engineering, with a focus 
 
 ## Certifications
 
-- Databricks Certified Data Engineer Associate
+- [Databricks Certified Data Engineer Associate](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fcredentials.databricks.com%2F4e4a121d-1b14-4a70-a1dc-3743fc3035dc&urlhash=QF2D&mt=amQ6B8DyhcZMoydIedBrEvxYzFdZltkuzXzudxpSkHiN4JVORBkfQzraeVLoOR28Y3-ZdmDPwqtLeGd-edXo6_0MSyg0YIaUHcNNEyBMttHKh3CItDi6xMBjrNryt8mYR7O7AAaqQLbWBEzP7oDFn_-obP5y5fumZkVwdmw3blTWBAO-98E3hv6njZQ&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BHLbxldmYTDWmRziIwZRQDA%3D%3D)
 
 ## Featured Projects
 
