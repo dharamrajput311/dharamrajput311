@@ -54,4 +54,4 @@ Key implementation areas:
 
 ## Connect With Me
 
-[LinkedIn](www.linkedin.com/in/dharamsingh-rajput)
+[LinkedIn](https://www.linkedin.com/in/dharamsingh-rajput/)
